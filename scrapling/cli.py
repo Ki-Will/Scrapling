@@ -646,6 +646,8 @@ def stealthy_fetch(
     )
     from scrapling.fetchers import StealthyFetcher
 
+import utils.transport
+import utils.session
     __Request_and_Save(StealthyFetcher.fetch, url, output_file, css_selector, ai_targeted=ai_targeted, **kwargs)
 
 
